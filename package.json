@@ -1,0 +1,49 @@
+{
+  "name": "news-4-v",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A Strapi application",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "deploy": "strapi deploy",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --write"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.10.1",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^4.2.5",
+    "globals": "^16.5.0",
+    "prettier": "^2.8.8"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "4.26.0",
+    "@strapi/plugin-i18n": "4.26.0",
+    "@strapi/plugin-users-permissions": "4.26.0",
+    "@strapi/provider-email-nodemailer": "^5.31.3",
+    "@strapi/strapi": "4.26.0",
+    "nodemailer": "^7.0.11",
+    "pg": "8.8.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "5.3.4",
+    "styled-components": "5.3.3"
+  },
+  "author": {
+    "name": "A Strapi developer"
+  },
+  "strapi": {
+    "uuid": "2d592126-151c-4471-b2ce-85bf42a5ce71"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=20.x.x",
+    "npm": ">=6.0.0"
+  },
+  "license": "MIT"
+}

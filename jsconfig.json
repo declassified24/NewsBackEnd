@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "target": "ES2021",
+    "allowJs": true,
+    "types": ["node"]
+  },
+  "exclude": ["node_modules"]
+}
