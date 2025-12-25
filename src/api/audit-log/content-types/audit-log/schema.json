@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "audit_logs",
+  "info": {
+    "singularName": "audit-log",
+    "pluralName": "audit-logs",
+    "displayName": "Audit Log",
+    "description": "Logs of all actions and errors"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "action": { "type": "string", "required": true },
+    "entity": { "type": "string", "required": true },
+    "entityId": { "type": "integer" },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "timestamp": { "type": "datetime", "required": true },
+    "details": { "type": "json" }
+  }
+}
